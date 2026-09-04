@@ -9,8 +9,8 @@ This project focuses on analyzing customer turnover (churn) for a telecommunicat
 * **Competitive Pressure:** "Competitor made better offer" was the top reason for leaving (22.9%).
 
 ## 🛠️ Tools Used
-* **Data Visualization:** [Write here: Excel / Power BI / Tableau]
-* **Data Cleaning:** [Write here: Power Query / Python]
+* **Data Visualization:** Power BI
+* **Data Cleaning:** SQL
 
 ## 🖼️ Dashboards
 ![Churn Overview](./Screenshots/21773.jpg)
